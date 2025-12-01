@@ -1,0 +1,26 @@
+name: voka
+
+description: A voice chat AI assistant app similar to ChatGPT.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.17.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  speech_to_text: ^7.3.0
+  flutter_tts: ^3.8.5
+  http: ^1.2.1
+  record: ^6.1.1
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
